@@ -22,8 +22,6 @@ I am an MCA graduate and an aspiring Java Full Stack Developer. I enjoy building
 - REST APIs
 
 ## 📂 Projects
-
-- 🏦 Bank Management System
 - 📘 Java Array Practice
 
 ## 🎯 Career Objective
