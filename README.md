@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋, I'm Sonali Sahoo
 
-<!--
-**its-sonali/its-sonali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Java Full Stack Developer | Fresher
 
-Here are some ideas to get you started:
+I am an MCA graduate and an aspiring Java Full Stack Developer. I enjoy building Java applications, solving programming problems, and learning modern backend technologies. I am currently looking for an opportunity where I can contribute, learn, and grow as a software developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+- Java
+- Spring Boot
+- JDBC
+- SQL & PL/SQL
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+## 📚 Currently Learning
+
+- Spring Boot
+- Microservices
+- REST APIs
+
+## 📂 Projects
+
+- 🏦 Bank Management System
+- 📘 Java Array Practice
+
+## 🎯 Career Objective
+
+To start my career as a Java Full Stack Developer and contribute to building high-quality software while continuously improving my technical skills.
+
+## 📫 Contact
+
+- 📧 Email: sonali42958@gmail.com
+- 📍 Hyderabad, India
+
+⭐ Thank you for visiting my profile!
